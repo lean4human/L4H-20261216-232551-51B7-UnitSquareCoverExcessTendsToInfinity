@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232551-51B7-UnitSquareCoverExcessTendsToInfinity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9d6845d8deed0830c35d1b227253da040059502aa1a89d6324772e53aac9847f",
+      "source": {
+        "revision": "d7deeec8127a5800552dae59a18fd49c807ca81c",
+        "path": "README.md",
+        "sha256": "9ba78224d79929c7d35ecc057aea202d77cc3f1286c6d820b8d6ff84375778a7",
+        "authors": [
+          "Alexander Soifer"
+        ],
+        "locator": "Open Problem Garden, node 37327, Discussion, lower bound conjecture",
+        "prior_credit": "Soifer prints a lower bound in asymptotic notation on page 382. We follow Sira Sriswasdi’s explicit interpretation in Section 1 that a bounded excess cannot suffice."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative integer $K$, is it true that for all sufficiently large integers $n$ no square of side $L>n$ can be covered with at most $n^2+K$ unit squares?",
+          "title": "Divergence of the extra tile count in square coverings",
+          "value": "The question asks whether the minimum excess tends to infinity."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $K$，是否对所有充分大的整数 $n$ 都无法用至多 $n^2+K$ 个单位正方形覆盖任何边长 $L>n$ 的正方形？",
+          "title": "正方形覆盖所需额外块数是否趋于无穷？",
+          "value": "这个问题问最少所需的额外块数是否趋于无穷。"
+        }
+      }
+    }
+  }
 }
