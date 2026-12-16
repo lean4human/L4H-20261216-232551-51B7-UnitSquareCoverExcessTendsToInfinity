@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "O(1)",
+      "id": "fixed",
+      "lean_fragment": "∀ K : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "asymptotic",
+      "id": "eventual",
+      "lean_fragment": "∃ N : ℕ, ∀ n : ℕ, N ≤ n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n^2+O(1)",
+      "id": "excess",
+      "lean_fragment": "m ≤ n ^ 2 + K → ¬ canCover37327 n m",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n+\\epsilon",
+      "id": "side",
+      "lean_fragment": "(n : ℝ) < L",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "unit squares",
+      "id": "tiles",
+      "lean_fragment": "c i ^ 2 + s i ^ 2 = 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-d7deeec8127a5800552dae59a18fd49c807ca81c",
+  "reading": {
+    "en": {
+      "contribution": "The question asks whether the minimum excess tends to infinity.",
+      "credit": "Soifer prints a lower bound in asymptotic notation on page 382. We follow Sira Sriswasdi’s explicit interpretation in Section 1 that a bounded excess cannot suffice.",
+      "motivation": "Ruling out one extra tile alone would allow two extra tiles for arbitrarily large orders.",
+      "statement": "For every nonnegative integer $K$, is it true that for all sufficiently large integers $n$ no square of side $L>n$ can be covered with at most $n^2+K$ unit squares?",
+      "title": "Divergence of the extra tile count in square coverings"
+    },
+    "zh": {
+      "contribution": "这个问题问最少所需的额外块数是否趋于无穷。",
+      "credit": "Soifer 在第 382 页用渐近符号记下下界。这里采用 Sira Sriswasdi 第 1 节所述的解释，即额外块数有界就不足以覆盖。",
+      "motivation": "仅排除多一块的铺法仍容许在任意大的阶数上多两块就够用。",
+      "statement": "对每个非负整数 $K$，是否对所有充分大的整数 $n$ 都无法用至多 $n^2+K$ 个单位正方形覆盖任何边长 $L>n$ 的正方形？",
+      "title": "正方形覆盖所需额外块数是否趋于无穷？"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-232551-51B7-UnitSquareCoverExcessTendsToInfinity",
+  "review_scope": {
+    "boundary_cases": "Side length strictly exceeds the integer. All four sides of each square are included.",
+    "correspondence": {
+      "conclusion": "No count under the specified ceiling works once n exceeds a threshold depending on K.",
+      "correspondence": "The Garden and Soifer compress the bound into asymptotic notation without stating the quantifiers. Section 1 of Sriswasdi explicitly rules out a bounded excess as the conjecture. Integer thresholds suffice since any real bound can be rounded up.",
+      "definitions": "Translate and rotate the target to the box from zero to L in each coordinate. The two projection directions are orthogonal unit vectors. Each absolute projection from the center must be at most one half.",
+      "hypotheses": "Use closed unit squares with independent rotations and translations. Overlaps and protrusions are allowed. The entire closed target must be covered.",
+      "reviewer": "site-review-ne29LPg6QsaT9Vn8kKdkyn2omJ90o44FFDp3w0mMD6U",
+      "scope": "Sriswasdi’s reading of the conjecture. No rate of divergence is imposed.",
+      "source_statement": "For every nonnegative integer $K$, is it true that for all sufficiently large integers $n$ no square of side $L>n$ can be covered with at most $n^2+K$ unit squares?"
+    },
+    "dependencies": "Real arithmetic, natural order, absolute value and finite indices.",
+    "domains": "Finite indexed families of closed squares in the real Euclidean plane.",
+    "nonvacuity": "A grid with n plus one rows and n plus one columns covers a strictly larger square.",
+    "preparer": "site-publication-d7deeec8127a5800552dae59a18fd49c807ca81c",
+    "reviewer": "site-review-ne29LPg6QsaT9Vn8kKdkyn2omJ90o44FFDp3w0mMD6U",
+    "source_sha256": "9ba78224d79929c7d35ecc057aea202d77cc3f1286c6d820b8d6ff84375778a7",
+    "target_digest": "9d6845d8deed0830c35d1b227253da040059502aa1a89d6324772e53aac9847f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Alexander Soifer"
+    ],
+    "locator": "Open Problem Garden, node 37327, Discussion, lower bound conjecture",
+    "path": "README.md",
+    "prior_credit": "Soifer prints a lower bound in asymptotic notation on page 382. We follow Sira Sriswasdi’s explicit interpretation in Section 1 that a bounded excess cannot suffice.",
+    "revision": "d7deeec8127a5800552dae59a18fd49c807ca81c",
+    "sha256": "9ba78224d79929c7d35ecc057aea202d77cc3f1286c6d820b8d6ff84375778a7"
+  },
+  "source_digest": "9ba78224d79929c7d35ecc057aea202d77cc3f1286c6d820b8d6ff84375778a7",
+  "sources": {
+    "README.md": {
+      "sha256": "9ba78224d79929c7d35ecc057aea202d77cc3f1286c6d820b8d6ff84375778a7"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\n\ndef insideUnit37327 (a b c s x y : ℝ) : Prop :=\n  |c * (x - a) + s * (y - b)| ≤ 1 / 2 ∧\n  |c * (y - b) - s * (x - a)| ≤ 1 / 2\n\ndef cover37327 (m : ℕ) (L : ℝ) (a b c s : Fin m → ℝ) : Prop :=\n  (∀ i, c i ^ 2 + s i ^ 2 = 1) ∧\n  ∀ x y : ℝ, 0 ≤ x → x ≤ L → 0 ≤ y → y ≤ L →\n    ∃ i : Fin m, insideUnit37327 (a i) (b i) (c i) (s i) x y\n\ndef canCover37327 (n m : ℕ) : Prop :=\n  ∃ L : ℝ, (n : ℝ) < L ∧ ∃ a b c s : Fin m → ℝ, cover37327 m L a b c s\n\ndef wishpool_target_prop : Prop :=\n  ∀ K : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n →\n    ∀ m : ℕ, m ≤ n ^ 2 + K → ¬ canCover37327 n m",
+    "state": "preparing",
+    "target_digest": "9d6845d8deed0830c35d1b227253da040059502aa1a89d6324772e53aac9847f"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A zero allowance is already impossible by the area test.",
+      "clause": "fixed",
+      "conclusion": "The extra budget is arbitrary but fixed before taking the limit.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The extra budget is arbitrary but fixed before taking the limit.",
+      "dependencies": "The bounded excess interpretation is explicit in arXiv 2609.15876v1 Section 1. It imposes no particular divergent rate.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Every positive order allows a larger square covered by the next integer grid, so the question concerns its excess.",
+      "quantifiers": "Each fixed natural allowance receives a threshold before quantifying over orders and smaller counts.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The extra budget is arbitrary but fixed before taking the limit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero allowance is already impossible by the area test.",
+      "clause": "eventual",
+      "conclusion": "The threshold may depend on the prescribed excess.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The threshold may depend on the prescribed excess.",
+      "dependencies": "The bounded excess interpretation is explicit in arXiv 2609.15876v1 Section 1. It imposes no particular divergent rate.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Every positive order allows a larger square covered by the next integer grid, so the question concerns its excess.",
+      "quantifiers": "Each fixed natural allowance receives a threshold before quantifying over orders and smaller counts.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The threshold may depend on the prescribed excess.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero allowance is already impossible by the area test.",
+      "clause": "excess",
+      "conclusion": "Every tile count up to the budget is excluded.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Every tile count up to the budget is excluded.",
+      "dependencies": "The bounded excess interpretation is explicit in arXiv 2609.15876v1 Section 1. It imposes no particular divergent rate.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Every positive order allows a larger square covered by the next integer grid, so the question concerns its excess.",
+      "quantifiers": "Each fixed natural allowance receives a threshold before quantifying over orders and smaller counts.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. Every tile count up to the budget is excluded.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero allowance is already impossible by the area test.",
+      "clause": "side",
+      "conclusion": "The selected real side length strictly exceeds the integer order.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The selected real side length strictly exceeds the integer order.",
+      "dependencies": "The bounded excess interpretation is explicit in arXiv 2609.15876v1 Section 1. It imposes no particular divergent rate.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Every positive order allows a larger square covered by the next integer grid, so the question concerns its excess.",
+      "quantifiers": "Each fixed natural allowance receives a threshold before quantifying over orders and smaller counts.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The selected real side length strictly exceeds the integer order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero allowance is already impossible by the area test.",
+      "clause": "tiles",
+      "conclusion": "Each pair of direction coordinates has squared norm one.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Each pair of direction coordinates has squared norm one.",
+      "dependencies": "The bounded excess interpretation is explicit in arXiv 2609.15876v1 Section 1. It imposes no particular divergent rate.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Every positive order allows a larger square covered by the next integer grid, so the question concerns its excess.",
+      "quantifiers": "Each fixed natural allowance receives a threshold before quantifying over orders and smaller counts.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. Each pair of direction coordinates has squared norm one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "73c80106da3beca6c3a50d03d452f03a0154c994e7ac2b8e8adeb3cd462d0fb1",
+  "repository": "lean4human/L4H-20261216-232551-51B7-UnitSquareCoverExcessTendsToInfinity",
+  "reviewer_operation": "site-review-ne29LPg6QsaT9Vn8kKdkyn2omJ90o44FFDp3w0mMD6U",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Each fixed natural allowance receives a threshold before quantifying over orders and smaller counts. The bounded excess interpretation is explicit in arXiv 2609.15876v1 Section 1. It imposes no particular divergent rate. A zero allowance is already impossible by the area test.",
+  "source_digest": "9ba78224d79929c7d35ecc057aea202d77cc3f1286c6d820b8d6ff84375778a7",
+  "target_id": "proposition"
+}
