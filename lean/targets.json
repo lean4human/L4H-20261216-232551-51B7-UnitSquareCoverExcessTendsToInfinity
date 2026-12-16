@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "9d6845d8deed0830c35d1b227253da040059502aa1a89d6324772e53aac9847f",
-      "source": {
-        "revision": "d7deeec8127a5800552dae59a18fd49c807ca81c",
-        "path": "README.md",
-        "sha256": "9ba78224d79929c7d35ecc057aea202d77cc3f1286c6d820b8d6ff84375778a7",
-        "authors": [
-          "Alexander Soifer"
-        ],
-        "locator": "Open Problem Garden, node 37327, Discussion, lower bound conjecture",
-        "prior_credit": "Soifer prints a lower bound in asymptotic notation on page 382. We follow Sira Sriswasdi’s explicit interpretation in Section 1 that a bounded excess cannot suffice."
-      },
       "reading": {
         "en": {
           "statement": "For every nonnegative integer $K$, is it true that for all sufficiently large integers $n$ no square of side $L>n$ can be covered with at most $n^2+K$ unit squares?",
@@ -35,7 +23,43 @@
           "title": "正方形覆盖所需额外块数是否趋于无穷？",
           "value": "这个问题问最少所需的额外块数是否趋于无穷。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Side length strictly exceeds the integer. All four sides of each square are included.",
+        "correspondence": {
+          "conclusion": "No count under the specified ceiling works once n exceeds a threshold depending on K.",
+          "correspondence": "The Garden and Soifer compress the bound into asymptotic notation without stating the quantifiers. Section 1 of Sriswasdi explicitly rules out a bounded excess as the conjecture. Integer thresholds suffice since any real bound can be rounded up.",
+          "definitions": "Translate and rotate the target to the box from zero to L in each coordinate. The two projection directions are orthogonal unit vectors. Each absolute projection from the center must be at most one half.",
+          "hypotheses": "Use closed unit squares with independent rotations and translations. Overlaps and protrusions are allowed. The entire closed target must be covered.",
+          "reviewer": "site-review-ne29LPg6QsaT9Vn8kKdkyn2omJ90o44FFDp3w0mMD6U",
+          "scope": "Sriswasdi’s reading of the conjecture. No rate of divergence is imposed.",
+          "source_statement": "For every nonnegative integer $K$, is it true that for all sufficiently large integers $n$ no square of side $L>n$ can be covered with at most $n^2+K$ unit squares?"
+        },
+        "dependencies": "Real arithmetic, natural order, absolute value and finite indices.",
+        "domains": "Finite indexed families of closed squares in the real Euclidean plane.",
+        "evidence": {
+          "audit_sha256": "3fe0a6dce3cfbe8ce0fb330b77ac5a8be21dd0755b1456dc587fb9fd7798e8f4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "73c80106da3beca6c3a50d03d452f03a0154c994e7ac2b8e8adeb3cd462d0fb1"
+        },
+        "nonvacuity": "A grid with n plus one rows and n plus one columns covers a strictly larger square.",
+        "preparer": "site-publication-d7deeec8127a5800552dae59a18fd49c807ca81c",
+        "reviewer": "site-review-ne29LPg6QsaT9Vn8kKdkyn2omJ90o44FFDp3w0mMD6U",
+        "source_sha256": "9ba78224d79929c7d35ecc057aea202d77cc3f1286c6d820b8d6ff84375778a7",
+        "target_digest": "9d6845d8deed0830c35d1b227253da040059502aa1a89d6324772e53aac9847f"
+      },
+      "source": {
+        "authors": [
+          "Alexander Soifer"
+        ],
+        "locator": "Open Problem Garden, node 37327, Discussion, lower bound conjecture",
+        "path": "README.md",
+        "prior_credit": "Soifer prints a lower bound in asymptotic notation on page 382. We follow Sira Sriswasdi’s explicit interpretation in Section 1 that a bounded excess cannot suffice.",
+        "revision": "d7deeec8127a5800552dae59a18fd49c807ca81c",
+        "sha256": "9ba78224d79929c7d35ecc057aea202d77cc3f1286c6d820b8d6ff84375778a7"
+      },
+      "state": "ready",
+      "target_digest": "9d6845d8deed0830c35d1b227253da040059502aa1a89d6324772e53aac9847f"
     }
   }
 }
